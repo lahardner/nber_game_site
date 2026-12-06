@@ -5,17 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2d316160-51a9-4668-b8fd-70a2adf58b73" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/andrew-neel-_71nlAn-2YA-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/fabrice-villard-Jrl_UQcZqOc-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/florian-klauer-mk7D-4UCfmg-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/kui-ye-chen-NuOGFo4PudE-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/logo.png" beforeDir="false" afterPath="$PROJECT_DIR$/assets/images/logo.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/nicholas-kwok-VBWWscZtszY-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/images/yoann-siloine-dyaxQ-aoGWY-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/js/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/js/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/preview.jpg" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,7 +72,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795798057556</updated>
       <workItem from="1795798058984" duration="2564000" />
-      <workItem from="1796437904138" duration="22492000" />
+      <workItem from="1796437904138" duration="24156000" />
     </task>
     <servers />
   </component>
