@@ -1,0 +1,147 @@
+:root {
+    --luci-purple: #6826fc;
+    --luci-violet: #aea2f9;
+    --luci-pink: #f281f6;
+    --luci-cyan: #5ef2d6;
+    --luci-blk: #212229;
+    --luci-grey: #666666;
+}
+
+.luci-purple {
+    color: var(--luci-purple);
+}
+
+.luci-violet {
+    color: var(--luci-violet);
+}
+
+.luci-pink {
+    color: var(--luci-pink);
+}
+
+.luci-cyan{
+    color: var(--luci-cyan);
+}
+
+.luci-blk {
+    color: var(--luci-blk);
+}
+
+.luci-grey {
+    color: var(--luci-grey);
+}
+
+.faculty-glyphic {
+    font-family: 'Faculty Glyphic', serif;
+}
+.shippori-mincho {
+    font-family: 'Shippori Mincho B1', serif;
+}
+.question h4 {
+    cursor: pointer;
+}
+.faq {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+@media (max-width: 480px) {
+    .faq {
+        gap: 10px;
+    }
+}
+.question p {
+    display: none;
+}
+.question.active p {
+    display: block;
+}
+.question p {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+.question.active p {
+    display: block;
+    opacity: 1;
+}
+
+.floating-form {
+    padding: 2.5rem;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.floating-form input {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-bottom: 2px solid #333333;
+    background: transparent;
+    color: #aea2f9;
+    outline: none;
+    font-family: 'Shippori Mincho B1', serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.floating-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-bottom: 2px solid #333333;
+    background: transparent;
+    color: #aea2f9;
+    outline: none;
+    font-family: 'Shippori Mincho B1', serif;
+    max-width: 780px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.floating-form label {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #333333;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.floating-form input:focus {
+    border-bottom-color: #6826fc;
+}
+
+.floating-form textarea:focus {
+    border-bottom-color: #6826fc;
+}
+
+.floating-form .btn {
+    display: block;
+    padding: 12px 26px;
+    border: 2px solid #6826fc;
+    border-radius: 10px;
+    background: transparent;
+    color: #6826fc;
+    font-family: 'Shippori Mincho B1', serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+    margin: 12px auto 0;
+}
+.floating-form .btn:hover {
+    background: #6826fc;
+    color: #ffffff;
+}
+.floating-form .btn:active {
+    background: #6826fc;
+    border-color: #6826fc;
+}
+.floating-form .btn:focus-visible {
+    outline: 2px solid #6826fc;
+    outline-offset: 3px;
+}

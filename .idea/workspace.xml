@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2d316160-51a9-4668-b8fd-70a2adf58b73" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/luci.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
@@ -72,7 +73,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795798057556</updated>
       <workItem from="1795798058984" duration="2564000" />
-      <workItem from="1796437904138" duration="24156000" />
+      <workItem from="1796437904138" duration="34149000" />
     </task>
     <servers />
   </component>

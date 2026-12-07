@@ -11,73 +11,8 @@
     <link rel="stylesheet" type="text/css"
         href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
     <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
-    <link rel="stylesheet" type="text/css" href="nbrhood.css" />
+    <link rel="stylesheet" type="text/css" href="luci.css" />
 
-    <style>
-        :root {
-            --luci-purple: #6826fc;
-            --luci-violet: #aea2f9;
-            --luci-pink: #f281f6;
-            --luci-cyan: #5ef2d6;
-            --luci-grey: #212229;
-        }
-
-        .luci-purple {
-            color: var(--luci-purple)
-        }
-
-        .luci-violet {
-            color: var(--luci-violet)
-        }
-
-        .luci-pink {
-            color: var(--luci-pink)
-        }
-
-        .luci-cyan{
-            color: var(--luci-cyan)
-        }
-
-        .luci-grey {
-            color: var(--luci-grey)
-        }
-
-        .faculty-glyphic {
-            font-family: 'Faculty Glyphic', serif
-        }
-        .shippori-mincho {
-            font-family: 'Shippori+Mincho+B1', serif;
-        }
-        .question h2 {
-            cursor: pointer;
-        }
-        .faq {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        @media (max-width: 480px) {
-            .faq {
-                gap: 10px;
-            }
-        }
-        .question p {
-            display: none;
-        }
-        .question.active p {
-            display: block;
-        }
-        .question p {
-            display: none;
-            opacity: 0;
-            transition: opacity 0.3s ease-in-out;
-        }
-        .question.active p {
-            display: block;
-            opacity: 1;
-        }
-
-    </style>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const questions = document.querySelectorAll('.question');
@@ -116,51 +51,53 @@
     <!-- featured blog -->
     <section id="details" class="p-10 md-p-l10">
         <div class="md-w-75pc">
-            <h2 class="white fs-l3 fw-900 lh-1">welcome</h2>
-            <p class="indigo-lightest fw-600 fs-m1 opacity-50 my-5">We offer services meant to bridge the knowledge gap between small creators and
+            <h2 class="white fs-l3 fw-900 lh-1">Welcome</h2>
+            <p class="luci-violet fw-600 fs-m1 my-5 shippori-mincho">We offer services meant to bridge the knowledge gap between small creators and
                 what it takes to launch a video game, ranging from focused consultation meant to bootstrap you to be self-sufficient to
                 bespoke management of your title for you. We typically begin work with developers in pre-release, but we also offer live-ops support for live titles.<br><br>
                 Reach out if you feel this aligns with your project needs. We'd love to know more about your game and how we can support your release;
-                if there's alignment, we typically have a meet and greet at no cost before a preliminary invoice is drawn up.</p>
-        </div>
-        <h1>F.A.Q.</h1>
-        <div class="faq">
+                if there's alignment, we typically have a meet and greet at no cost before a preliminary invoice is drawn up.</p></div>
+    </section>
+
+    <section id="faq" class="p-10 md-p-l10">
+        <div class="faq md-w-75pc">
+            <h1>F.A.Q.</h1>
             <div class="question">
                 <h4 class="white fw-600 fs-m2 mt-10">What is your pricing?</h4>
-                <p class="indigo-lightest fw-600 fs-m1 opacity-50">This is heavily based on the size of your project and the level of embedded support you're seeking. We build a plan that suits your needs, and your needs determine how much time, effort, and expertise is required on our part. For example, budgeting for a PC launch is clearly smaller in scope than handling multiple console launches, and even per platform and per title, features like multiplayer, networking, and in-app purchases all play additional roles in budget.
-                    What this looks like practically:
-                    - We tend to bill 1 of 2 ways:
-                    - Hourly consultation at a flat rate, typically $50 USD per hour
-                    - Project Work: preferably, we bundle up and quote you for specific pieces of work and impact on your project. We have more flexibility in pricing in this model.
-                    - In either case, no billable work occurs until we have a signed contract and/or preliminarily invoice.
-                    We're here to address your team’s needs and specific gaps you may have, which means we're happy to build plans as lean or as supported as you desire.
-                    If you're reading this asking "I need a release manager but I'm afraid what this will cost" - please reach out; we’re happy to discuss what support for your project may look like.
+                <p class="luci-violet fw-600 fs-m1 shippori-mincho">This is heavily based on the size of your project and the level of embedded support you're seeking. We build a plan that suits your needs, and your needs determine how much time, effort, and expertise is required on our part. For example, a PC launch is smaller in scope than handling a console launch, and per platform and per title, features like multiplayer, networking, and in-app purchases all play additional roles in budget. <br><br>
+                    What this looks like practically:<br>
+                    &emsp;• We bill either as:<br>
+                    &emsp;&emsp;• Hourly consultation at a flat rate, <i>typically</i> $50 USD per hour<br>
+                    &emsp;&emsp;• Project Work: preferably, we bundle up and quote you for specific pieces of work and impact on your project. We have more flexibility in pricing in this model.<br>
+                    &emsp;• In either case, no billable work occurs until we have a signed contract and/or preliminarily invoice.<br><br>
+                    We're here to address your team’s needs and specific gaps you may have, which means we're happy to build plans as lean or as supported as you desire. If you're reading this asking "I need a release manager but I'm afraid what this will cost" - please reach out; we’re happy to discuss what support for your project may look like.
                 </p>
             </div>
             <div class="question">
                 <h4 class="white fw-600 fs-m2 mt-10">Do you have experience with ____?</h4>
-                <p class="indigo-lightest fw-600 fs-m1 opacity-50">We have experience with launching games onto Steam, iOS, Google Play, Xbox, PlayStation, and Nintendo, including store page metadata, SKU publishing, and extensive familiarity with live-ops / post-launch patching.</p>
+                <p class="luci-violet fw-600 fs-m1 shippori-mincho">We have experience with launching games onto Steam, iOS, Google Play, Xbox, PlayStation, and Nintendo, including store page metadata, SKU publishing, and extensive familiarity with live-ops / post-launch patching.</p>
             </div>
             <div class="question">
                 <h4 class="white fw-600 fs-m2 mt-10">Are you a publisher?</h4>
-                <p class="indigo-lightest fw-600 fs-m1 opacity-50">Not at this time.<br>
+                <p class="luci-violet fw-600 fs-m1 shippori-mincho">Not at this time.<br>
 
                     We specialize in filling the gaps video game developers without a publisher often encounter when self-publishing their game, or when a publisher may only be filling the role of funding. Our role is more of a consulting agency or contracting house, though we look forward to one day having the size and scope to be a publisher.</p>
             </div>
             <div class="question">
                 <h4 class="white fw-600 fs-m2 mt-10">Hey, I still have a question?</h4>
-                <p class="indigo-lightest fw-600 fs-m1 opacity-50">Great! Please reach out using the form before, we look forward to hearing from you.</p>
+                <p class="luci-violet fw-600 fs-m1 shippori-mincho">Great! Please reach out using the form before, we look forward to hearing from you.</p>
             </div>
         </div>
     </section>
 
     <!-- reach out -->
-    <section class="p-10 md-p-l5">
-        <div class="br-8 bg-indigo-lightest-10 p-5 md-p-l5 flex flex-wrap md-justify-between md-items-center">
-            <form action="https://api.postcatch.io/submit/yegp7gd4b24jlpr" method="POST">
-                <input type="email" name="email" placeholder="Your email" />
+    <section class="p-10 md-p-l10">
+        <div class="md-w-75pc br-8 p-5 flex flex-wrap md-justify-center md-items-center">
+            <form class="floating-form" action="https://api.postcatch.io/submit/yegp7gd4b24jlpr" method="POST">
+                <input type="name" name="name" placeholder="Your name" /><br>
+                <input type="email" name="email" placeholder="Your email" /><br>
                 <textarea name="message" placeholder="Tell us about yourself & your project here"></textarea>
-                <button type="submit">Send</button>
+                <button class="btn"  type="submit">Send</button>
             </form>
         </div>
     </section>
@@ -170,8 +107,10 @@
         <div class="flex flex-wrap">
             <div class="md-w-25pc mb-10">
                 <img src="assets/images/logo.png" class="w-l5" alt="">
-                <div class="white opacity-70 fs-s2 mt-4 md-pr-10">
-                    <p>based on <a target="_blank" href="https://github.com/bansal/hook-theme">bansal/hook-theme</a>. icons by <a target="_blank" href="https://icons8.com">Icons8</a></p>
+                <div class="white opacity-70 fs-s2 mt-4 md-pr-10 shippori-mincho">
+                    <p>based on <a target="_blank" href="https://github.com/bansal/hook-theme" class="luci-grey">bansal/hook-theme</a>.
+                        css from <a target="_blank" href="https://www.buttoncraft.co/" class="luci-grey">ButtonCraft</a> and <a target="_blank" href="https://ivyforms.com/blog/examples-of-css-forms/" class="luci-grey">IvyForms</a>.
+                        icons by <a target="_blank" href="https://icons8.com" class="luci-grey">Icons8</a>.</p>
                 </div>
             </div>
             <div class="w-100pc md-w-50pc">
