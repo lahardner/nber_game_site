@@ -5,9 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2d316160-51a9-4668-b8fd-70a2adf58b73" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/luci.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/luci.css" beforeDir="false" afterPath="$PROJECT_DIR$/luci.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,7 +73,9 @@
       <option name="presentableId" value="Default" />
       <updated>1795798057556</updated>
       <workItem from="1795798058984" duration="2564000" />
-      <workItem from="1796437904138" duration="34149000" />
+      <workItem from="1796437904138" duration="34378000" />
+      <workItem from="1796663857432" duration="1566000" />
+      <workItem from="1796703485246" duration="876000" />
     </task>
     <servers />
   </component>
